@@ -22,7 +22,7 @@
 
 ![vscode3](https://github.com/user-attachments/assets/671b6ee2-f703-4e79-8d5f-79d8c5db72ce)
 
-> - Zadejte URL GitHub repozitáře který chcete použít (https://github.com/Ferenc1234/operacni-systemy), stiskněte enter a vyberte složku na vašem počítači, kam chcete repozitář klonovat (Je doporučeno ji pojmenovat podle repozitáře pro snadnou orientaci).
+> - Zadejte URL GitHub repozitáře který chcete použít (https://github.com/UzivatelskeJmeno/JmenoRepozitare), stiskněte enter a vyberte složku na vašem počítači, kam chcete repozitář klonovat (Je doporučeno ji pojmenovat podle repozitáře pro snadnou orientaci).
 
 ![vscode4](https://github.com/user-attachments/assets/4ca112b6-e226-4b0f-985e-4ed87a4d7cbb)
 
