@@ -17,14 +17,16 @@
 > - Klikněte na ikonu "Source Control" (tři tečky spojené čarou. Popř. zkratka CTRL+Shift+G) v levém sloupci VS Code.
 
 ![vscode2](https://github.com/user-attachments/assets/0da54436-b462-4a0c-a45c-fa1a772a533b)
-
+<br><br>
 > - a poté na "Clone Repository" 
 
 ![vscode3](https://github.com/user-attachments/assets/671b6ee2-f703-4e79-8d5f-79d8c5db72ce)
+<br><br>
 
 > - Zadejte URL GitHub repozitáře který chcete použít (https://github.com/UzivatelskeJmeno/JmenoRepozitare), stiskněte enter a vyberte složku na vašem počítači, kam chcete repozitář klonovat (Je doporučeno ji pojmenovat podle repozitáře pro snadnou orientaci).
 
 ![vscode4](https://github.com/user-attachments/assets/4ca112b6-e226-4b0f-985e-4ed87a4d7cbb)
+<br><br>
 
 
 3. Vytvoření změn a commit
