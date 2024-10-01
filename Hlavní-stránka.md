@@ -9,15 +9,12 @@
 1. Instalace Visual Studio Code
 
 - Pokud jej ještě nemáte nainstalovaný, stáhněte si Visual Studio Code (VS Code) z [oficiální stránky](https://code.visualstudio.com/) a nainstalujte ho na svém počítači.
-- Pokud vám to vyhovuje více, můžete se přihlásit se studentským účtem a použit [GitHub codespaces](https://github.com/features/codespaces). Váhodaa codespaces je, že jej můžete používat odkudkoliv a nemusíte po každém zavření počítače commitovat. (codespaces funguje podobně jako virtální stroj s ubuntu)
+- Pokud vám to vyhovuje více, můžete se přihlásit se studentským účtem a použit [GitHub codespaces](https://github.com/features/codespaces). Výhoda codespaces je, že jej můžete používat odkudkoliv a nemusíte po každém zavření počítače commitovat. (codespaces funguje podobně jako virtuální stroj s ubuntu OS)
 
 2. Klonování repozitáře
 - Pokud již máte založený repozitář:
-> - Po přihlášení do Visual Studio Code klikněte na "Clone GitHub repository" 
 
-![vscode1](https://github.com/user-attachments/assets/213947d1-b823-459a-ac61-c3135a81e15c)
-
-> - Pokud zde nic takového nevidíte, můžete použít existující ikonu "Source Control" (-tři tečky spojené čarou, popř. zkratka CTRL+Shift+G) v levém sloupci VS Code 
+> - Klikněte na ikonu "Source Control" (tři tečky spojené čarou. Popř. zkratka CTRL+Shift+G) v levém sloupci VS Code.
 
 ![vscode2](https://github.com/user-attachments/assets/0da54436-b462-4a0c-a45c-fa1a772a533b)
 
