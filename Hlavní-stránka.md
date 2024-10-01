@@ -14,19 +14,21 @@
 2. Klonování repozitáře
 - Pokud již máte založený repozitář:
 > - Po přihlášení do Visual Studio Code klikněte na "Clone GitHub repository" 
-<img src="https://github.com/Ferenc1234/operacni-systemy/blob/main/obrazky/vscode1.png">
+
+![vscode1](https://github.com/user-attachments/assets/213947d1-b823-459a-ac61-c3135a81e15c)
 
 > - Pokud zde nic takového nevidíte, můžete použít existující ikonu "Source Control" (-tři tečky spojené čarou, popř. zkratka CTRL+Shift+G) v levém sloupci VS Code 
 
-   <img src="https://github.com/Ferenc1234/operacni-systemy/blob/main/obrazky/vscode2.png"> 
+![vscode2](https://github.com/user-attachments/assets/0da54436-b462-4a0c-a45c-fa1a772a533b)
 
 > - a poté na "Clone Repository" 
 
-   <img src="https://github.com/Ferenc1234/operacni-systemy/blob/main/obrazky/vscode3.png">
+![vscode3](https://github.com/user-attachments/assets/671b6ee2-f703-4e79-8d5f-79d8c5db72ce)
 
 > - Zadejte URL GitHub repozitáře který chcete použít (https://github.com/Ferenc1234/operacni-systemy), stiskněte enter a vyberte složku na vašem počítači, kam chcete repozitář klonovat (Je doporučeno ji pojmenovat podle repozitáře pro snadnou orientaci).
 
-<img src="https://github.com/Ferenc1234/operacni-systemy/blob/main/obrazky/vscode4.png">
+![vscode4](https://github.com/user-attachments/assets/4ca112b6-e226-4b0f-985e-4ed87a4d7cbb)
+
 
 3. Vytvoření změn a commit
 
