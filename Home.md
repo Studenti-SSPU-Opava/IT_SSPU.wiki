@@ -1,1 +1,9 @@
-Welcome to the IT_SSPU wiki!
+# Vítejte na wiki repozitáře IT SŠPU.
+
+## Návody:
+
+### Jak začít s githubem:
+### Jak udělat váš první commit:
+### Jak přispět do tohoto repozitáře:
+
+
