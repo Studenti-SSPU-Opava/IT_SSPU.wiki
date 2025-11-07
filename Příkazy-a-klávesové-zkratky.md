@@ -1,5 +1,7 @@
 # Příkazy a klávesové zkratky
 
+
+<details>
 <summary><strong>Git — rychlý přehled (rozklikněte pro více)</strong></summary>
 
 **Legenda**
