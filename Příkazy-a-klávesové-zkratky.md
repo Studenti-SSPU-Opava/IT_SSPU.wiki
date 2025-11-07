@@ -1,755 +1,221 @@
-# Git Příkazy
+# Git / Linux / Windows — Kompaktní přehled
 
-Kompletní přehled příkazů pro práci s Git verzovacím systémem.
+Tato stránka je zkrácená verze wiki, která skryje dlouhé sekce a zobrazí je pouze po rozkliknutí. Hlavní obsah je organizován do skládacích bloků (<details>), takže se v bočním menu nebudou objevovat všechny podnadpisy.
 
-## 📝 Legenda
-- `""` - Vyplnit hodnotu (uvozovky nejsou součástí příkazu)
+<details>
+<summary><strong>Git — rychlý přehled (rozklikněte pro více)</strong></summary>
+
+**Legenda**
+- `""` - Vyplnit hodnotu
 - `<>` - Volitelný parametr
 - `[]` - Povinný parametr
 
----
-
-## 🔧 Základní konfigurace
-
-### Nastavit globální e-mail pro Git
-Nastavení vašeho e-mailu, který bude přiřazen k vašim commitům.
-
+**Základní konfigurace**
 ```bash
 git config --global user.email "vas@email.com"
-```
-
-### Nastavit globální jméno pro Git
-Nastavení vašeho jména, které bude zobrazeno u vašich commitů.
-
-```bash
 git config --global user.name "Vaše Jméno"
 ```
 
----
-
-## 📥 Klonování a stahování
-
-### Klonovat repozitář z GitHubu
-Vytvoří lokální kopii vzdáleného repozitáře.
-
+**Klonování / stahování**
 ```bash
-# HTTPS metoda
+# HTTPS
 git clone https://github.com/jmeno/nazev-repozitaru.git
-
-# SSH metoda
+# SSH
 git clone git@github.com:jmeno/nazev-repozitaru.git
-```
 
-### Stáhnout změny ze vzdáleného repozitáře
-Stáhne a automaticky sloučí změny z remote repozitáře.
-
-```bash
 git pull
 ```
 
----
-
-## 💾 Commitování změn
-
-### Přidat všechny změny do přípravy na commit
-Připraví všechny změněné soubory k commitu.
-
+**Commitování**
 ```bash
 git add .
-```
-
-### Přidat konkrétní soubor
-```bash
 git add nazev-souboru.txt
-```
-
-### Provést commit s komentářem
-Uloží změny s popisnou zprávou.
-
-```bash
 git commit -m "Popis provedených změn"
+git commit    # otevře editor
 ```
 
-### Provést commit (otevře editor pro zprávu)
+**Push**
 ```bash
-git commit
-```
-
----
-
-## 📤 Odesílání změn
-
-### Odeslat změny na GitHub
-Nahraje vaše lokální commity na remote repozitář.
-
-```bash
-# Odeslat do aktuální branch
 git push
-
-# Odeslat do konkrétní branch
 git push origin nazev-branch
 ```
 
----
-
-## 🔍 Zobrazení informací
-
-### Zobrazit status repozitáře
+**Zobrazení informací**
 ```bash
 git status
-```
-
-### Zobrazit historii commitů
-```bash
 git log
-```
-
-### Zobrazit změny v souborech
-```bash
 git diff
 ```
 
----
-
-## 🌿 Práce s větvemi (branches)
-
-### Vytvořit novou větev
+**Práce s větvemi**
 ```bash
 git branch nazev-vetve
-```
-
-### Přepnout se na větev
-```bash
 git checkout nazev-vetve
-```
-
-### Vytvořit a přepnout se na novou větev
-```bash
 git checkout -b nazev-vetve
-```
-
-### Seznam všech větví
-```bash
 git branch -a
 ```
 
----
-
-## 🔐 SSH klíče
-
-### Kopírovat SSH klíč na server
-Zkopíruje váš veřejný SSH klíč na vzdálený server pro bezpečné připojení.
-
+**SSH**
 ```bash
 ssh-copy-id uzivatelske-jmeno@ip-adresa-serveru
 ```
 
----
+Užitečné tipy: dělat `git pull` před `git push`, commitovat často, používat `.gitignore`.
+</details>
 
-## 💡 Užitečné tipy
+<details>
+<summary><strong>Linux — užitečné příkazy (rozklikněte pro více)</strong></summary>
 
-- Před každým `git push` je dobré udělat `git pull` pro stažení aktuálních změn
-- Commitujte často a s popisnými zprávami
-- Používejte `.gitignore` soubor pro ignorování nepotřebných souborů
-
-
-
-
-
-
-# Linux Příkazy
-
-Kompletní přehled užitečných příkazů pro práci s Linuxem.
-
-## 📝 Legenda
-- `""` - Vyplnit hodnotu (uvozovky nejsou součástí příkazu)
-- `<>` - Volitelný parametr
-- `[]` - Povinný parametr
-
----
-
-## 📁 Správa souborů a složek
-
-### Změnit aktuální složku (Change Directory)
+**Správa souborů**
 ```bash
 cd cesta/k/slozce
-```
-
-### Vytvořit novou složku (Make Directory)
-```bash
 mkdir nazev-složky
-```
-
-### Vytvořit soubor
-```bash
 touch adresář/nazev-souboru.txt
-```
-
-### Zobrazit obsah složky
-```bash
 ls
-ls -la  # Podrobný výpis včetně skrytých souborů
-```
-
-### Kopírovat soubor
-```bash
+ls -la
 cp zdroj cil
-```
-
-### Přesunout/přejmenovat soubor
-```bash
 mv zdroj cil
-```
-
-### Smazat soubor
-```bash
 rm nazev-souboru
-```
-
-### Smazat složku
-```bash
 rm -r nazev-složky
 ```
 
----
-
-## 👤 Správa uživatelů a oprávnění
-
-### Přepnout se na účet root (superuživatel)
+**Uživatelé a oprávnění**
 ```bash
 sudo prikaz
-```
-
-### Přidat uživatele (jako root)
-```bash
 adduser název-uživatele
-```
-
-### Odebrat uživatele (jako root)
-```bash
 deluser název-uživatele
-```
-
-### Přidat skupinu (jako root)
-```bash
 addgroup název-skupiny
-```
-
-### Odebrat skupinu (jako root)
-```bash
 delgroup název-skupiny
-```
-
-### Přidat uživatele do skupiny (jako root)
-```bash
 usermod -a -G název-skupiny název-uživatele
-```
-
-### Změnit vlastnictví souboru
-```bash
 chown uzivatel:skupina cesta/k/souboru
-```
-
-### Změnit oprávnění souboru
-```bash
 chmod 755 cesta/k/souboru
-# Číselné hodnoty: 7=rwx, 6=rw-, 5=r-x, 4=r--
 ```
 
----
-
-## 📦 Správa balíčků (APT)
-
-### Instalovat balíček pomocí APT
-```bash
-sudo apt install název-balíčku
-```
-
-### Aktualizovat seznam dostupných balíčků
+**APT (Debian/Ubuntu)**
 ```bash
 sudo apt update
-```
-
-### Upgradovat nainstalované balíčky
-```bash
+sudo apt install název-balíčku
 sudo apt upgrade
-```
-
-### Hledat instalační balíček
-```bash
 apt-cache search název-balíčku
-```
-
-### Odinstalovat balíček
-```bash
 sudo apt remove název-balíčku
 ```
 
----
-
-## 🌐 Síťové příkazy
-
-### Zobrazit IP adresu v terminálu
+**Síť**
 ```bash
 ip addr show
-# Nebo kratší verze
 ip a
-```
-
-### Přihlásit se přes SSH na vzdálený server
-```bash
 ssh uzivatelske-jmeno@ip-adresa-serveru
-```
-
-### Odhlásit se ze SSH serveru
-```bash
-exit
-```
-
-### Kopírovat soubor na/z vzdáleného serveru
-```bash
-# Kopírování na server
 scp cesta/k/souboru uzivatel@server:/cilova/cesta/
-
-# Kopírování ze serveru
-scp uzivatel@server:/cesta/k/souboru /lokalni/cesta/
-```
-
-### Test připojení k serveru
-```bash
 ping ip-adresa
 ```
 
----
-
-## 📄 Práce s textovými soubory
-
-### Zobrazit obsah souboru
+**Textové soubory**
 ```bash
 cat nazev-souboru.txt
-```
-
-### Editovat soubor v Midnight Commander
-```bash
-mcedit nazev-souboru.txt
-```
-
-### Zobrazit začátek souboru
-```bash
-head nazev-souboru.txt
-head -n 20 soubor.txt  # Prvních 20 řádků
-```
-
-### Zobrazit konec souboru
-```bash
-tail nazev-souboru.txt
-tail -n 20 soubor.txt  # Posledních 20 řádků
-```
-
-### Sledovat obsah souboru v reálném čase
-Užitečné pro sledování log souborů.
-```bash
+head -n 20 soubor.txt
+tail -n 20 soubor.txt
 tail -f cesta/k/souboru.log
-```
-
-### Hledat text v souborech
-```bash
 grep "hledany-text" soubor.txt
-grep -r "hledany-text" slozka/  # Rekurzivní hledání
+grep -r "hledany-text" slozka/
 ```
 
----
-
-## 🖥️ Správa procesů
-
-### Zobrazit procesy
+**Procesy**
 ```bash
-ps aux          # Všechny procesy
-ps              # Pouze vaše procesy
-ps ax           # Všechny aktuální procesy
-```
-
-### Interaktivní zobrazení procesů
-```bash
-top             # Základní monitoring
-htop            # Vylepšená verze (může vyžadovat instalaci)
-```
-
-### Ukončit proces
-```bash
-kill PID                # Normální ukončení
-kill -9 PID             # Vynucené ukončení
-killall nazev-procesu   # Ukončit všechny procesy daného jména
-```
-
-### Změnit prioritu procesu
-```bash
-# nice: nastavit prioritu při spuštění (-20 až +19)
+ps aux
+top
+htop
+kill PID
+kill -9 PID
+killall nazev-procesu
 nice -n 10 prikaz
-
-# renice: změnit prioritu běžícího procesu
 renice -n 19 -p PID
 ```
 
-### Sledovat I/O operace
-```bash
-iotop  # Zobrazí procesy podle využití disku
-```
-
----
-
-## 💾 Správa disků
-
-### Zobrazit informace o blokových zařízeních
+**Disky**
 ```bash
 lsblk
-```
-
-### Zobrazit UUID disků
-```bash
 blkid
-```
-
-### Vytvořit souborový systém
-```bash
-mkfs.ext4 /dev/sdXY      # ext4
-mkfs.vfat /dev/sdXY      # FAT32
-mkfs.ntfs /dev/sdXY      # NTFS
-```
-
-### Připojit disk
-```bash
+mkfs.ext4 /dev/sdXY
 mount /dev/sdXY /mnt/pripojny-bod
-```
-
-### Odpojit disk
-```bash
 umount /mnt/pripojny-bod
+df -h
+du -sh slozka/
 ```
 
-### Zobrazit využití disku
+**Nástroje**
 ```bash
-df -h               # Místo na discích
-du -sh slozka/      # Velikost složky
-```
-
----
-
-## 📊 Systémové informace
-
-### Zobrazit systémové zprávy
-```bash
-dmesg | more
-dmesg | less
-```
-
-### Zobrazit logy přihlášení
-```bash
-last
-```
-
-### Zobrazit informace o systému
-```bash
-uname -a            # Všechny informace
-lsb_release -a      # Informace o distribuci
-```
-
-### Zobrazit využití RAM
-```bash
-free -h
-```
-
----
-
-## 🔧 Pokročilé nástroje
-
-### Screen - virtuální terminály
-Vytváří virtuální terminály, které můžete odpojit a znovu připojit.
-```bash
-screen              # Spustit novou session
-screen -d           # Odpojit session
-screen -r           # Znovu připojit session
-screen -ls          # Seznam sessions
-```
-
-### Spustit příkaz na pozadí
-```bash
-nohup prikaz &      # Příkaz poběží i po odhlášení
-```
-
-### Opakovat příkaz v intervalech
-```bash
-watch -n 2 prikaz   # Spustí příkaz každé 2 sekundy
-```
-
-### Vytvořit symbolický link
-```bash
+screen
+nohup prikaz &
+watch -n 2 prikaz
 ln -s /cesta/k/zdroji /cesta/k/linku
+code .
 ```
 
-### Spustit VS Code z terminálu
-```bash
-code .              # Otevře aktuální složku
-code soubor.txt     # Otevře konkrétní soubor
-```
+Tipy: `man prikaz`, `prikaz --help`, Tab pro doplňování, Ctrl+C ukončí.
+</details>
 
----
+<details>
+<summary><strong>Windows — základní příkazy (rozklikněte pro více)</strong></summary>
 
-## 💡 Užitečné tipy
+**Základ**
+- Otevřít CMD: Win + R → cmd
+- Otevřít PowerShell: Win + R → powershell
 
-- Použijte `man prikaz` pro zobrazení manuálové stránky k příkazu
-- Použijte `prikaz --help` pro rychlou nápovědu
-- Šipka nahoru/dolů v terminálu zobrazí historii příkazů
-- Tab klávesa doplní názvy souborů a příkazů
-- Ctrl+C ukončí běžící příkaz
-- Ctrl+Z pozastaví běžící příkaz
-
-
-# Windows Příkazy
-
-Přehled užitečných příkazů pro práci s Windows.
-
----
-
-## 🖥️ Základní příkazy
-
-### Otevřít příkazový řádek (Command Prompt)
-Stiskněte `Win + R` a napište:
-```bash
-cmd
-```
-
-### Otevřít PowerShell
-Stiskněte `Win + R` a napište:
-```bash
-powershell
-```
-
-### Otevřít PowerShell jako správce
-Stiskněte `Win + X` a vyberte "Windows PowerShell (správce)"
-
----
-
-## 📁 Správa souborů
-
-### Zobrazit obsah složky
+**Soubory**
 ```bash
 dir
-```
-
-### Změnit složku
-```bash
 cd cesta\ke\slozce
-```
-
-### Vytvořit složku
-```bash
 mkdir název-složky
-```
-
-### Smazat soubor
-```bash
 del nazev-souboru.txt
-```
-
-### Smazat složku
-```bash
 rmdir /s název-složky
-```
-
-### Kopírovat soubor
-```bash
 copy zdroj cil
-```
-
-### Přesunout soubor
-```bash
 move zdroj cil
 ```
 
----
-
-## 🌐 Síťové příkazy
-
-### Zobrazit IP konfiguraci
+**Síť**
 ```bash
 ipconfig
-ipconfig /all  # Podrobné informace
-```
-
-### Test připojení
-```bash
+ipconfig /all
 ping adresa
-```
-
-### Zobrazit síťová připojení
-```bash
-netstat
-netstat -an  # Všechna připojení a porty
-```
-
-### Obnovit IP adresu
-```bash
+netstat -an
 ipconfig /release
 ipconfig /renew
-```
-
-### Vyčistit DNS cache
-```bash
 ipconfig /flushdns
 ```
 
----
+Tipy: `prikaz /?` pro nápovědu, spuštění jako správce pravým tlačítkem.
+</details>
 
-## 💡 Užitečné tipy
+<details>
+<summary><strong>Užitečné odkazy a zdroje (rozklikněte)</strong></summary>
 
-- Použijte `prikaz /?` pro zobrazení nápovědy k příkazu
-- Tab klávesa doplní názvy souborů a složek
-- Šipka nahoru/dolů zobrazí historii příkazů
-- Pro spuštění příkazu jako správce, klikněte pravým tlačítkem na CMD/PowerShell a vyberte "Spustit jako správce"
+- Python (úvod): https://www.youtube.com/watch?v=kqtD5dpn9C8
+- Python (hlouběji): https://www.youtube.com/watch?v=_uQrJ0TkZlc
+- HTML validátor: https://validator.w3.org
+- CSS validátor: https://jigsaw.w3.org/css-validator/
+- MDN Web Docs: https://developer.mozilla.org/
+- Git dokumentace: https://git-scm.com/doc
+- GitHub: https://github.com
+- Stack Overflow: https://stackoverflow.com
+</details>
 
+<details>
+<summary><strong>Klávesové zkratky (rozklikněte)</strong></summary>
 
+Speciální znaky (české rozložení):
+- Vlnovka ~: Alt Gr + Shift + 1
+- Hashtag #: Alt Gr + X
+- Ampersand &: Alt Gr + C
+- Pipe |: Alt Gr + W
+- Zpětné lomítko \: Alt Gr + Q
+- Složené závorky { }: Alt Gr + B / Alt Gr + N
+- Hranaté závorky [ ]: Alt Gr + F / Alt Gr + G
+- Dolní podtržítko _: Shift + -
+- Dolar $: Alt Gr + Ů
+- Euro €: Alt Gr + E
+- Zavináč @: Alt Gr + V
 
-# Užitečné Odkazy
+Tipy: Alt Gr = pravý Alt; pokud nefunguje, zkuste Ctrl + Alt.
+</details>
 
-Kolekce užitečných odkazů na tutoriály, nástroje a validátory.
-
----
-
-## 🐍 Python
-
-### Naučte se Python za hodinu
-Rychlý úvod do Pythonu pro začátečníky.
-- **Odkaz:** https://www.youtube.com/watch?v=kqtD5dpn9C8
-
-### Podrobný Python tutoriál
-Kompletnější tutoriál pro hlubší pochopení Pythonu.
-- **Odkaz:** https://www.youtube.com/watch?v=_uQrJ0TkZlc
-
----
-
-## 🌐 Web Development
-
-### Validátor HTML stránek
-Oficiální nástroj W3C pro ověření validity HTML kódu.
-- **Odkaz:** https://validator.w3.org
-- **Použití:** Vložte URL nebo nahrajte HTML soubor pro kontrolu chyb a varování
-
-### CSS Validátor
-Nástroj pro validaci CSS kódu.
-- **Odkaz:** https://jigsaw.w3.org/css-validator/
-
----
-
-## 📚 Dokumentace
-
-### MDN Web Docs
-Komplexní dokumentace pro web technologie (HTML, CSS, JavaScript).
-- **Odkaz:** https://developer.mozilla.org/
-
-### Git Dokumentace
-Oficiální dokumentace pro Git.
-- **Odkaz:** https://git-scm.com/doc
-
----
-
-## 🔧 Online Nástroje
-
-### GitHub
-Platforma pro hosting Git repozitářů.
-- **Odkaz:** https://github.com
-
-### Stack Overflow
-Q&A komunita pro programátory.
-- **Odkaz:** https://stackoverflow.com
-
----
-
-## 💡 Tipy
-
-- Většina výukových videí má české titulky, které můžete zapnout v nastavení
-- Pro validaci webových stránek používejte validátory pravidelně během vývoje
-- Dokumentace je nejlepší zdroj informací - naučte se v ní vyhledávat
-
-
-
-
-# Klávesové Zkratky
-
-Jak psát speciální znaky na klávesnici (české rozložení, pokud není uvedeno jinak).
-
----
-
-## 🔤 Speciální znaky
-
-### Vlnovka ~
-```
-Alt Gr + Shift + 1
-```
-(Číslo 1 nahoře nad písmeny, ne v numerické klávesnici)
-
-### Hashtag #
-```
-Alt Gr + X
-```
-
-### Ampersand &
-```
-Alt Gr + C
-```
-
-### "Trubka" (pipe) |
-```
-Alt Gr + W
-```
-
-### Zpětné lomítko \
-```
-Alt Gr + Q
-```
-
-### Složená závorka levá {
-```
-Alt Gr + B
-```
-
-### Složená závorka pravá }
-```
-Alt Gr + N
-```
-
-### Hranaté závorky [ ]
-```
-Alt Gr + F  (levá [)
-Alt Gr + G  (pravá ])
-```
-
-### Dolní znak _
-```
-Shift + -  (pomlčka)
-```
-
-### Dolar $
-```
-Alt Gr + Ů
-```
-
-### Euro €
-```
-Alt Gr + E
-```
-
-### Zavináč @
-```
-Alt Gr + V
-```
-
----
-
-## 💡 Užitečné tipy
-
-- **Alt Gr** (pravý Alt) se používá pro psaní speciálních znaků
-- Na české klávesnici jsou některé znaky přístupné jen přes Alt Gr
-- Pokud Alt Gr nefunguje, zkuste použít **Ctrl + Alt** současně
-
-
+Poznámka: Pokud preferujete oddělení do samostatných stránek (např. jedna stránka pro Git, jedna pro Linux), mohu upravit tuto stránku tak, aby obsahovala jen odkazy na jednotlivé podstránky místo celé dokumentace.
