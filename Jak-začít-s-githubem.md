@@ -41,7 +41,4 @@
 
 - Pokud nejste příhlášeni, zadejte vaše údaje a poté taktéž povolte otevření odkazu ve VSCode.
 
-### Jak přispět do tohoto repozitáře:
-
-
 
