@@ -1,8 +1,5 @@
-# Git / Linux / Windows — Kompaktní přehled
+# Příkazy a klávesové zkratky
 
-Tato stránka je zkrácená verze wiki, která skryje dlouhé sekce a zobrazí je pouze po rozkliknutí. Hlavní obsah je organizován do skládacích bloků (<details>), takže se v bočním menu nebudou objevovat všechny podnadpisy.
-
-<details>
 <summary><strong>Git — rychlý přehled (rozklikněte pro více)</strong></summary>
 
 **Legenda**
